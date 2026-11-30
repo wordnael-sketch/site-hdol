@@ -207,11 +207,13 @@ dialog.lb figcaption{color:#fff;font:500 1.05rem var(--display)}
 .equipe figure img{border-radius:24px;box-shadow:var(--sombra)}
 .equipe figure figcaption{font-size:.92rem;color:var(--tinta-suave);margin-top:.75rem}
 .docs{list-style:none;margin:2rem 0 0;padding:0;display:grid}
-.docs li{display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem;padding:1.1rem 0;border-bottom:1px solid var(--linha)}
+.docs li{display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem;align-items:baseline;padding:1.1rem 0;border-bottom:1px solid var(--linha)}
 .docs li:first-child{border-top:1px solid var(--linha)}
-.docs b{font:600 1.15rem var(--display);color:var(--azul-escuro)}
-.docs .crm{font-size:.92rem;color:var(--tinta-suave);text-align:right}
-.docs .area-d{grid-column:1/-1;color:var(--tinta-suave);font-size:1rem}
+.docs b{font:600 1.15rem/1.25 var(--display);color:var(--azul-escuro)}
+.docs .crm{font:600 .92rem var(--display);color:var(--tinta-suave);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.docs .tit{grid-column:1/-1;color:var(--tinta);font-size:1rem}
+.docs .form{grid-column:1/-1;color:var(--tinta-suave);font-size:.95rem}
+@media (max-width:560px){.docs li{grid-template-columns:1fr}.docs .crm{text-align:left}}
 .pend{display:inline-block;font-size:.78rem;font-family:var(--display);background:#fff1c7;color:#6b4e00;border-radius:6px;padding:.05rem .45rem;margin-left:.35rem;vertical-align:middle}
 @media (max-width:900px){.equipe .wrap{grid-template-columns:1fr}}
 
@@ -500,16 +502,16 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);paddin
       <figcaption>Corpo clínico do HDOL.</figcaption>
     </figure>
     <div>
-      <h2 id="h-eq">De pai para filhos</h2>
-      <p class="lead" style="margin-top:1rem">O HDOL nasceu de uma família de oftalmologistas: pai, filho e filha, hoje ao lado de uma equipe que cobre cada fase da visão, da infância à maturidade.</p>
-      <ul class="docs">
-        <li><b>Dr. João Carlos Cendron</b><span class="crm">CRM 4604/DF</span><span class="area-d">Glaucoma, refrativa e pediatria</span></li>
-        <li><b>Dra. Giovanna Cendron</b><span class="crm">CRM 022528/DF</span><span class="area-d">Catarata</span></li>
-        <li><b>Dr. Gabriel Cendron</b><span class="crm">CRM 020311/DF</span><span class="area-d">Retina. Responsável técnico</span></li>
-        <li><b>Dr. João Lúcio Cendron</b><span class="crm">CRM 26286/DF</span><span class="area-d">Retina e catarata</span></li>
-        <li><b>Dra. Janiffer Keiko</b><span class="crm">CRM 21365/DF</span><span class="area-d">Plástica ocular</span></li>
-        <li><b>Dra. Virgínia Delacroix</b><span class="crm">CRM 5618/DF</span><span class="area-d">Oftalmopediatria e estrabismo</span></li>
-      </ul>
+      <h2 id="h-eq">Nosso corpo clínico</h2>
+      <p class="lead" style="margin-top:1rem">O HDOL nasceu de uma família de médicos e hoje reúne um corpo clínico que acompanha a visão da infância à maturidade.</p>
+    <ul class="docs">
+      <li><b>Dr. Gabriel Scotta Silva Cendron</b><span class="crm">CRM-DF 20311 | RQE 19630</span><span class="tit">Médico Oftalmologista</span><span class="form">Graduação em Medicina – UNICEPLAC (2013)</span></li>
+      <li><b>Dra. Giovanna Scotta Silva Cendron de Mendonça</b><span class="crm">CRM-DF 22528</span><span class="tit">Médica</span><span class="form">Graduação em Medicina – UNICEPLAC (2015)</span></li>
+      <li><b>Dra. Janiffer Keiko Vieira Yoneyama</b><span class="crm">CRM-DF 21365 | RQE 23412</span><span class="tit">Médica Oftalmologista</span><span class="form">Graduação em Medicina – ITPAC Porto Nacional (2014)</span></li>
+      <li><b>Dr. João Carlos Cendron</b><span class="crm">CRM-DF 4604 | RQE 25806</span><span class="tit">Médico Oftalmologista</span><span class="form">Graduação em Medicina – Universidade de Brasília (1982)</span></li>
+      <li><b>Dr. João Lúcio Scotta Silva Cendron</b><span class="crm">CRM-DF 26286</span><span class="tit">Médico</span><span class="form">Graduação em Medicina – UNICEPLAC (2019)</span></li>
+      <li><b>Dra. Virgínia Delacroix Cury</b><span class="crm">CRM-DF 5618 | RQE 9062</span><span class="tit">Médica Oftalmologista</span><span class="form">Graduação em Medicina – PUC-RS (1984)</span></li>
+    </ul>
     </div>
   </div>
 </section>
@@ -694,7 +696,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);paddin
       </ul>
     </div>
     <div class="legal">
-      <span>Responsável técnico: Dr. Gabriel Scotta Cendron, CRM 020311/DF</span>
+      <span>Responsável técnico: Dr. Gabriel Scotta Silva Cendron, CRM-DF 20311 | RQE 19630</span>
       <span>© 2026 Hospital de Olhos do Lago Norte</span>
     </div>
   </div>
